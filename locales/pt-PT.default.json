@@ -29,6 +29,11 @@
             "other": "{{count}} itens foram removidos."
           }
         }
+      },
+      "payment": {
+        "pending_payment": {
+          "open_test_payment": "Abrir pagamento de teste"
+        }
       }
     }
   }
